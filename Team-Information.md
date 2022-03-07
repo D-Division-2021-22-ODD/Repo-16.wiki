@@ -1,4 +1,4 @@
-# Welcome To Team 16
+# Team Information
 
 |SL.NO|NAME|SRN|ROLL NO.|
 |-----|----|---|--------|
